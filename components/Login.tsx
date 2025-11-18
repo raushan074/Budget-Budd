@@ -6,7 +6,7 @@ import { useAuth } from '../contexts/AuthContext';
 
 // IMPORTANT: REPLACE THIS WITH YOUR ACTUAL GOOGLE CLIENT ID FROM GOOGLE CLOUD CONSOLE
 // Example format: "123456789-abcdefg.apps.googleusercontent.com"
-const GOOGLE_CLIENT_ID = "236694838829-9ad88go06qqaf9nh00corvlnbu7unc2q.apps.googleusercontent.com";
+const GOOGLE_CLIENT_ID = "236694838829-k5873m7vflnttpkejiqf5cuclsb61ch5.apps.googleusercontent.com";
 
 const Login: React.FC = () => {
   const { login, register, loginWithGoogle, isLoading, error, setError } = useAuth();
